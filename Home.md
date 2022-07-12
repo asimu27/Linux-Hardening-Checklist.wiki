@@ -1,1 +1,1 @@
-# Welcome to the Linux-Hardening-Checklist wiki!
+Welcome to the Linux-Hardening-Checklist wiki!
